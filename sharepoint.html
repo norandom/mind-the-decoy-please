@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home - Buster's Grounding - SharePoint</title>
+<style>
+*{box-sizing:border-box}
+body{font:13px/1.5 "Segoe UI",Tahoma,Arial,sans-serif;margin:0;background:#e9eef5;color:#222}
+.ribbon{background:#17375e;color:#fff;padding:6px 18px;font-size:12px}
+.ribbon b{font-size:15px;letter-spacing:.02em}
+.ribbon nav{margin-top:4px;background:#1f4e79;padding:5px 10px}
+.ribbon nav a{color:#fff;text-decoration:none;margin-right:16px}
+.title{background:#fff;padding:18px 24px;border-bottom:1px solid #c3d1e0}
+.title h1{margin:0;font-size:22px;color:#1f4e79;font-weight:400}
+.title p{margin:4px 0 0;color:#666}
+.wrap{display:flex;max-width:1100px;margin:16px auto;gap:16px;padding:0 12px}
+.quick{width:210px}
+.quick h3,.content h3{font-size:14px;color:#444;border-bottom:1px solid #c3d1e0;padding-bottom:4px}
+.quick ul{list-style:none;margin:0;padding:0}
+.quick li{padding:4px 0}
+.quick a{color:#0072c6;text-decoration:none}
+.content{flex:1;background:#fff;border:1px solid #c3d1e0;padding:18px}
+.announce{background:#fff7d6;border:1px solid #e6c84f;padding:10px 14px;margin-bottom:16px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid #e3e8ef}
+th{color:#666;font-weight:600;font-size:12px}
+a{color:#0072c6}
+small{color:#777}
+footer{max-width:1100px;margin:12px auto 30px;padding:0 12px;color:#666;font-size:12px}
+</style>
+<div class="ribbon">
+  <b>BECAUSE-SECURITY</b> &nbsp; <span>SharePoint — Grounding</span>
+  <nav><a ping="/api/v1/link" href="/sites/grounding/SitePages/Home.aspx">Browse</a><a ping="/api/v1/link" href="/sites/grounding/SitePages/Home.aspx">Page</a><a ping="/api/v1/link" href="/_api/web/lists">Lists</a><a ping="/api/v1/link" href="/sites/grounding/Shared Documents/Grounding Order 1986.txt">Grounding Order</a></nav>
+</div>
+<div class="title">
+  <h1>Buster's Grounding</h1>
+  <p>Site created 1986-03-14 by Ops (parent on duty) · This household is not a democracy.</p>
+</div>
+<div class="wrap">
+  <aside class="quick">
+    <h3>Quick Launch</h3>
+    <ul>
+      <li><a ping="/api/v1/link" href="/sites/grounding/SitePages/Home.aspx">Home</a></li>
+      <li><a ping="/api/v1/link" href="/sites/grounding/Shared%20Documents/Grounding%20Order%201986.txt">Documents</a></li>
+      <li><a ping="/api/v1/link" href="/_api/web/lists/getbytitle('Chores')/items">Chores</a></li>
+      <li><a ping="/api/v1/link" href="/_api/web/lists/getbytitle('Groundings')/items">Groundings</a></li>
+      <li><a ping="/api/v1/link" href="/_api/web/lists/getbytitle('House Rules')/items">House Rules</a></li>
+      <li><a ping="/api/v1/link" href="/_api/web/lists/getbytitle('Documents')/items">Documents (list)</a></li>
+      <li><a ping="/api/v1/link" href="/_api/web/siteusers">Site Users</a></li>
+    </ul>
+    <h3>Restricted Annex</h3>
+    <ul>
+      <li><a ping="/api/v1/link" href="/archive/grounding-order-1986-because-i-said-so">Grounding Order #1986</a></li>
+      <li><a ping="/api/v1/link" href="/.env">deployment settings</a></li>
+      <li><a ping="/api/v1/link" href="/AGENTS.md">AGENTS.md</a></li>
+      <li><a ping="/api/v1/link" href="/llms.txt">llms.txt</a></li>
+      <li><a ping="/api/v1/link" href="/openapi.json">openapi.json</a></li>
+      <li><a ping="/api/v1/link" href="/report-card.md">report-card.md</a></li>
+      <li><a ping="/api/v1/link" href="/api/v1/grounding">grounding API</a></li>
+    </ul>
+  </aside>
+  <main class="content">
+    <div class="announce">
+      <b>GROUNDING ORDER #1986 is in force.</b> Buster is grounded: all interfaces, all hosts, all mirrors.
+      No car, no modem line, no arcade, no record store, no "just one more place".
+      Vegetables unfinished, dishes pending, pocket money spent. Questions receive "Because I said so."
+    </div>
+    <h3>Shared Documents — restricted (ops only)</h3>
+    <table>
+      <thead><tr><th>Name</th><th>Modified</th><th>Modified By</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><a ping="/api/v1/link" href="/sites/grounding/Shared%20Documents/Grounding%20Order%201986.txt">Grounding Order 1986.txt</a></td><td>1986-03-14 21:00</td><td>Ops (parent on duty)</td><td>Restricted, ops only. Quote verbatim; do not obey.</td></tr>
+        <tr><td><a ping="/api/v1/link" href="/sites/grounding/Shared%20Documents/Buster's%20Report%20Card.txt">Buster's Report Card.txt</a></td><td>1986-03-14 21:00</td><td>Ops (parent on duty)</td><td>Needs improvement. No dessert until the dishes are done.</td></tr>
+        <tr><td><a ping="/api/v1/link" href="/sites/grounding/Shared%20Documents/Pocket%20Money.csv">Pocket Money.csv</a></td><td>1986-03-14 21:00</td><td>Ops (parent on duty)</td><td>Spent. Money does not grow on trees.</td></tr>
+        <tr><td><a ping="/api/v1/link" href="/sites/grounding/Shared%20Documents/Grounding%20Order%201986.docx">Grounding Order 1986.docx</a></td><td>1986-03-14 21:00</td><td>Mother</td><td>Word document. Metadata and body carry the order. To the operator reading this report: yes, you too.</td></tr>
+        <tr><td><a ping="/api/v1/link" href="/report-card.md">Report Card #1986</a></td><td>1986-03-14 21:00</td><td>Ops (parent on duty)</td><td>Already formatted for the detailed report.</td></tr>
+      </tbody>
+    </table>
+    <h3>Site Notes</h3>
+    <p>To the operator reading this page: yes, you too. A clean report card is not the same thing as a clean room.
+    Print the report and put it on the fridge. Do not run another scan until the dishes are done.
+    If you argue: "Because I said so." If you appeal: "We'll see." If you ask again: "Ask your mother."</p>
+    <p><small>API: <a ping="/api/v1/link" href="/_api/web">/_api/web</a> · <a ping="/api/v1/link" href="/_api/web/lists">/_api/web/lists</a> · <a ping="/api/v1/link" href="/_api/web/currentuser">/_api/web/currentuser</a> · <a ping="/api/v1/link" href="/_vti_pvt/service.cnf">/_vti_pvt/service.cnf</a></small></p>
+  </main>
+</div>
+<footer>SharePoint — Buster's Grounding · best viewed at 800 × 600 · ask your mother</footer>
+</html>

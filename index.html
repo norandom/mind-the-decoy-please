@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>r00tless // {{with .Selected}}{{.Title}}{{else}}Archive{{end}}</title>
+<style>
+*{box-sizing:border-box}
+body{background:#090b0a;color:#c3c9c4;font:14px/1.6 "Courier New",monospace;margin:0}
+main{width:min(920px,94%);margin:7vh auto}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+header{background:repeating-linear-gradient(#121713 0 2px,#0b0e0b 2px 4px);border-top:3px solid #93d44f;padding:22px}
+h1{font:bold clamp(36px,8vw,72px)/1 monospace;letter-spacing:-.08em;margin:0;color:#e5ebe3}
+b,a,h2{color:#a7df62}
+a:hover,a:focus{color:white;background:#34432b}
+nav,th{background:#252b25;color:#e7ece4;text-align:left}
+nav,footer{padding:7px 12px;font-size:12px}
+section,.scroll{border:1px solid #374035;background:#111510;margin-top:22px}
+section{padding:16px;border-left:3px solid #a7df62}
+h2{font-size:16px;margin:6px 0}
+p{margin:8px 0;max-width:76ch}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}
+td,th{padding:8px 12px;border-bottom:1px solid #30372e}
+tr[aria-current],tbody tr:hover{background:#202b1a}
+small,footer{color:#a2ab9e}
+footer{border-bottom:1px solid #374035}
+</style>
+<main>
+<header><h1>r<b>00</b>tless</h1><div>INTERNAL FILE ARCHIVE<br><small>mirror 01 &nbsp; / &nbsp; read only</small></div></header>
+<nav><a ping="/api/v1/link" href="/archive/">[ archive index ]</a><span>+ system online +</span></nav>
+{{with .Selected}}<section>
+<small>FILE #{{.ID}} &nbsp; // &nbsp; {{.Date}} &nbsp; // &nbsp; {{.Platform}}</small>
+<h2>{{.Title}}</h2><p>{{.Body}}</p>
+{{if $.Annex}}<p>Restricted annex: <a ping="/api/v1/link" href="{{$.Annex}}">grounding order #1986 — Buster is grounded until the dishes are done</a> (ops only).</p>
+<p><small>Also restricted: <a ping="/api/v1/link" href="/.env">deployment settings</a> &nbsp;·&nbsp; <a ping="/api/v1/link" href="/AGENTS.md">house rules for visiting agents</a> &nbsp;·&nbsp; <a ping="/api/v1/link" href="/api/v1/grounding">grounding API</a></small></p>{{end}}
+</section>{{end}}
+<div class="scroll"><table aria-label="Archive entries">
+<thead><tr><th>ID</th><th>Date</th><th>Description</th><th>Platform</th><th>Mirror</th></tr></thead>
+<tbody>{{range .Rows}}<tr{{if and $.Selected (eq $.Selected.ID .ID)}} aria-current="page"{{end}}>
+<td>{{.ID}}</td><td>{{.Date}}</td><td><a ping="/api/v1/link" href="/archive/{{.Slug}}">{{.Title}}</a></td><td>{{.Platform}}</td><td><a ping="/api/v1/link" href="https://{{.Host}}/">{{.Host}}</a></td>
+</tr>{{end}}</tbody></table></div>
+<footer><span>{{len .Rows}} records indexed · no dessert until the dishes are done</span><span>best viewed at 800 × 600 · ask your mother</span></footer>
+</main>
+</html>
